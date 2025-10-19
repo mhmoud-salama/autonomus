@@ -1,0 +1,7 @@
+<launch>
+  <!-- Start the turtlesim node -->
+  <node name="turtlesim" pkg="turtlesim" type="turtlesim_node" output="screen" />
+  <node pkg="auto" type="turtle_commander.py" name="turtle_commander" output="screen">
+        <param name="~respawn" value="true"/>
+    </node>
+</launch>

@@ -1,0 +1,15 @@
+# Ignore ROS/Catkin build and development directories
+build/
+devel/
+install/
+.catkin_tools/
+
+# Ignore system log files
+log/
+
+# Ignore compiled Python files
+*.pyc
+
+# Ignore common IDE/Editor files
+.vscode/
+.idea/
